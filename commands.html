@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commandes — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+      <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a><a href="economy.html">Économie</a>
+      <a href="commands.html" class="active">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Commandes</span></div>
+  <div class="page-title-row">
+    <span class="page-emoji">📋</span>
+    <h1 class="page-title">Commandes</h1>
+  </div>
+  <p class="page-desc">Toutes les commandes disponibles pour les joueurs et les administrateurs.</p>
+</div>
+
+<div class="cmd-section">
+  <h2 style="margin-bottom:1.2rem;">Commandes Métiers</h2>
+  <table class="cmd-table">
+    <thead><tr><th>Commande</th><th>Description</th><th>Permission</th></tr></thead>
+    <tbody>
+      <tr><td><code>/job</code> <code>/jobs</code> <code>/metier</code></td><td>Ouvrir l'interface graphique</td><td><span class="perm-ok">jobs.use</span></td></tr>
+      <tr><td><code>/job join &lt;métier&gt;</code></td><td>Rejoindre un métier directement</td><td><span class="perm-ok">jobs.use</span></td></tr>
+      <tr><td><code>/job leave</code></td><td>Quitter son métier actuel</td><td><span class="perm-ok">jobs.use</span></td></tr>
+      <tr><td><code>/job info</code></td><td>Voir sa progression et son niveau</td><td><span class="perm-ok">jobs.use</span></td></tr>
+      <tr><td><code>/job top</code></td><td>Classement des meilleurs joueurs</td><td><span class="perm-ok">jobs.top</span></td></tr>
+      <tr><td><code>/job list</code></td><td>Lister les métiers disponibles</td><td><span class="perm-ok">jobs.use</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="margin: 2rem 0 1.2rem;">Commandes Économie</h2>
+  <table class="cmd-table">
+    <thead><tr><th>Commande</th><th>Description</th><th>Permission</th></tr></thead>
+    <tbody>
+      <tr><td><code>/money</code> <code>/balance</code> <code>/bal</code> <code>/argent</code></td><td>Voir son solde</td><td><span class="perm-ok">Tous</span></td></tr>
+      <tr><td><code>/money &lt;joueur&gt;</code></td><td>Voir le solde d'un autre joueur</td><td><span class="perm-ok">Tous</span></td></tr>
+      <tr><td><code>/pay &lt;joueur&gt; &lt;montant&gt;</code></td><td>Envoyer de l'argent</td><td><span class="perm-ok">Tous</span></td></tr>
+      <tr><td><code>/eco give &lt;joueur&gt; &lt;montant&gt;</code></td><td>Donner de l'argent (admin)</td><td><span class="perm-op">jobs.admin</span></td></tr>
+      <tr><td><code>/eco take &lt;joueur&gt; &lt;montant&gt;</code></td><td>Retirer de l'argent (admin)</td><td><span class="perm-op">jobs.admin</span></td></tr>
+      <tr><td><code>/eco set &lt;joueur&gt; &lt;montant&gt;</code></td><td>Définir un solde (admin)</td><td><span class="perm-op">jobs.admin</span></td></tr>
+      <tr><td><code>/eco reset &lt;joueur&gt;</code></td><td>Remettre le solde à 0 (admin)</td><td><span class="perm-op">jobs.admin</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="margin: 2rem 0 1.2rem;">Permissions</h2>
+  <table class="cmd-table">
+    <thead><tr><th>Permission</th><th>Description</th><th>Défaut</th></tr></thead>
+    <tbody>
+      <tr><td><code>jobs.use</code></td><td>Accéder aux commandes jobs de base</td><td><span class="perm-ok">true (tous)</span></td></tr>
+      <tr><td><code>jobs.top</code></td><td>Voir le classement des joueurs</td><td><span class="perm-ok">true (tous)</span></td></tr>
+      <tr><td><code>jobs.admin</code></td><td>Commandes /eco et administration</td><td><span class="perm-op">op uniquement</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="margin: 2rem 0 1.2rem;">Noms de métiers acceptés</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;">
+    <span class="badge-xp">hunter</span>
+    <span class="badge-xp">miner</span>
+    <span class="badge-xp">farmer</span>
+    <span class="badge-xp">lumberjack</span>
+    <span class="badge-tip">chasseur</span>
+    <span class="badge-tip">mineur</span>
+    <span class="badge-tip">fermier</span>
+    <span class="badge-tip">bucheron</span>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

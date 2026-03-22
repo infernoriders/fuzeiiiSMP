@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Économie — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+      <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+      <a href="economy.html" class="active">Économie</a>
+      <a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Économie</span></div>
+  <div class="page-title-row">
+    <span class="page-emoji">💰</span>
+    <h1 class="page-title">Économie</h1>
+  </div>
+  <p class="page-desc">Système monétaire intégré compatible Vault et ShopGUIPlus. Gérez votre argent, payez d'autres joueurs, et dépensez dans les shops.</p>
+</div>
+
+<div class="cmd-section">
+  <h2 style="margin-bottom:1.5rem;">Commandes monétaires</h2>
+  <div class="eco-grid">
+    <div class="eco-card">
+      <div class="eco-cmd">/money</div>
+      <div class="eco-desc">Voir son propre solde actuel</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/money &lt;joueur&gt;</div>
+      <div class="eco-desc">Voir le solde d'un autre joueur</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/pay &lt;joueur&gt; &lt;montant&gt;</div>
+      <div class="eco-desc">Envoyer de l'argent à un autre joueur</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/eco give &lt;j&gt; &lt;m&gt; <span class="eco-badge-admin">ADMIN</span></div>
+      <div class="eco-desc">Donner de l'argent à un joueur</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/eco take &lt;j&gt; &lt;m&gt; <span class="eco-badge-admin">ADMIN</span></div>
+      <div class="eco-desc">Retirer de l'argent d'un joueur</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/eco set &lt;j&gt; &lt;m&gt; <span class="eco-badge-admin">ADMIN</span></div>
+      <div class="eco-desc">Définir un solde précis</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/eco reset &lt;joueur&gt; <span class="eco-badge-admin">ADMIN</span></div>
+      <div class="eco-desc">Remettre le solde à 0</div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-cmd">/balance &nbsp;<span style="color:var(--muted);font-size:11px;">alias</span></div>
+      <div class="eco-desc">Alias de /money</div>
+    </div>
+  </div>
+
+  <h2 style="margin: 2rem 0 1.2rem;">Intégration Vault & ShopGUIPlus</h2>
+  <div class="compat-grid" style="background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:1.5rem;">
+    <div class="compat-row"><span>Enregistrement automatique comme provider Economy</span><span class="ok">✓ Priorité High</span></div>
+    <div class="compat-row"><span>ShopGUIPlus lit le solde directement</span><span class="ok">✓ Sans config</span></div>
+    <div class="compat-row"><span>EssentialsX peut cohabiter</span><span class="ok">✓ Priorité gérée</span></div>
+    <div class="compat-row"><span>Tout plugin utilisant l'API Vault Economy</span><span class="ok">✓ Compatible</span></div>
+  </div>
+
+  <h2 style="margin: 2rem 0 1.2rem;">Cycle de sauvegarde</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">
+    <div class="feature-item">
+      <div class="feature-icon">🔌</div>
+      <h3>Connexion</h3>
+      <p>Chargement depuis <code style="font-family:var(--mono);font-size:12px;color:var(--accent);">players/UUID.yml</code></p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">⚡</div>
+      <h3>Toutes les 5 min</h3>
+      <p>Sauvegarde automatique en arrière-plan de tous les joueurs connectés</p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">⬆</div>
+      <h3>Level up</h3>
+      <p>Sauvegarde immédiate à chaque montée de niveau</p>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">💾</div>
+      <h3>Déconnexion</h3>
+      <p>Sauvegarde garantie à chaque fois qu'un joueur quitte le serveur</p>
+    </div>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

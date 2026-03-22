@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mineur — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.page-title { color: #9ca3af; }</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a>
+      <a href="miner.html" class="active">Mineur</a>
+      <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+      <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Mineur</span></div>
+  <div class="page-title-row">
+    <span class="page-emoji">⛏</span>
+    <h1 class="page-title">Mineur</h1>
+  </div>
+  <p class="page-desc">Extrayez des minerais et matériaux pour progresser. Chaque bloc cassé compte — des plus communs aux plus rares.</p>
+</div>
+
+<div class="reward-section">
+  <h3>Minerais Overworld</h3>
+  <table class="reward-table">
+    <thead><tr><th>Bloc</th><th>XP</th><th>Argent</th><th>Variante Deepslate</th></tr></thead>
+    <tbody>
+      <tr><td>Charbon</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td><td><span class="badge-tip">+4 XP / +$0.60</span></td></tr>
+      <tr><td>Fer</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td><td><span class="badge-tip">+6 XP / +$1.20</span></td></tr>
+      <tr><td>Cuivre</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.80</span></td><td><span class="badge-tip">+5 XP / +$1.00</span></td></tr>
+      <tr><td>Or</td><td><span class="badge-xp">+8 XP</span></td><td><span class="badge-money">+$2.00</span></td><td><span class="badge-tip">+9 XP / +$2.20</span></td></tr>
+      <tr><td>Redstone</td><td><span class="badge-xp">+7 XP</span></td><td><span class="badge-money">+$1.50</span></td><td><span class="badge-tip">+8 XP / +$1.70</span></td></tr>
+      <tr><td>Lapis-Lazuli</td><td><span class="badge-xp">+8 XP</span></td><td><span class="badge-money">+$2.00</span></td><td><span class="badge-tip">+9 XP / +$2.20</span></td></tr>
+      <tr><td>Diamant</td><td><span class="badge-xp">+20 XP</span></td><td><span class="badge-money">+$10.00</span></td><td><span class="badge-tip">+22 XP / +$11.00</span></td></tr>
+      <tr><td>Émeraude</td><td><span class="badge-xp">+25 XP</span></td><td><span class="badge-money">+$12.00</span></td><td><span class="badge-tip">+27 XP / +$13.00</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="reward-section">
+  <h3>Minerais du Nether</h3>
+  <table class="reward-table">
+    <thead><tr><th>Bloc</th><th>XP</th><th>Argent</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Quartz du Nether</td><td><span class="badge-xp">+6 XP</span></td><td><span class="badge-money">+$1.50</span></td><td></td></tr>
+      <tr><td>Or du Nether</td><td><span class="badge-xp">+7 XP</span></td><td><span class="badge-money">+$1.80</span></td><td></td></tr>
+      <tr><td>Ancient Debris</td><td><span class="badge-xp">+50 XP</span></td><td><span class="badge-money">+$30.00</span></td><td><span class="badge-boss">Rare</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="reward-section">
+  <h3>Blocs communs</h3>
+  <table class="reward-table">
+    <thead><tr><th>Bloc</th><th>XP</th><th>Argent</th></tr></thead>
+    <tbody>
+      <tr><td>Pierre / Cobblestone</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+      <tr><td>Gravier</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+      <tr><td>Sable</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tips-section">
+  <div class="tips-box">
+    <h3>💡 Conseils Mineur</h3>
+    <ul>
+      <li>Minez en branche à Y=-58 pour maximiser les diamants</li>
+      <li>Le Nether est parfait pour l'Ancient Debris (Y=15) — utilisez le TNT ou le Bed trick</li>
+      <li>Utilisez Fortune III pour multiplier les drops et donc votre argent</li>
+      <li>La Deepslate donne légèrement plus d'XP — préférez les couches profondes</li>
+      <li>Les émeraudes se trouvent uniquement dans les biomes de montagne</li>
+    </ul>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fermier — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.page-title { color: #5fa832; }</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+      <a href="farmer.html" class="active">Fermier</a>
+      <a href="lumberjack.html">Bûcheron</a><a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Fermier</span></div>
+  <div class="page-title-row">
+    <span class="page-emoji">🌾</span>
+    <h1 class="page-title">Fermier</h1>
+  </div>
+  <p class="page-desc">Cultivez et récoltez des plantes pour progresser. Seules les cultures arrivées à pleine maturité sont récompensées.</p>
+</div>
+
+<div class="reward-section">
+  <h3>Cultures</h3>
+  <table class="reward-table">
+    <thead><tr><th>Culture</th><th>XP</th><th>Argent</th><th>Condition</th></tr></thead>
+    <tbody>
+      <tr><td>Blé</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Carottes</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Pommes de terre</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Betteraves</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Melon</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td><td><span class="badge-tip">Casser le bloc</span></td></tr>
+      <tr><td>Citrouille</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td><td><span class="badge-tip">Casser le bloc</span></td></tr>
+      <tr><td>Canne à sucre</td><td><span class="badge-xp">+2 XP</span></td><td><span class="badge-money">+$0.30</span></td><td><span class="badge-tip">Casser</span></td></tr>
+      <tr><td>Cactus</td><td><span class="badge-xp">+2 XP</span></td><td><span class="badge-money">+$0.30</span></td><td><span class="badge-tip">Casser</span></td></tr>
+      <tr><td>Baies de Sureau</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.80</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Cacao</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.80</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Verrue du Nether</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.20</span></td><td><span class="badge-tip">Maturité complète</span></td></tr>
+      <tr><td>Bambou</td><td><span class="badge-xp">+2 XP</span></td><td><span class="badge-money">+$0.30</span></td><td><span class="badge-tip">Casser</span></td></tr>
+      <tr><td>Kelp (Varech)</td><td><span class="badge-xp">+2 XP</span></td><td><span class="badge-money">+$0.30</span></td><td><span class="badge-tip">Casser</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tips-section">
+  <div class="tips-box">
+    <h3>💡 Conseils Fermier</h3>
+    <ul>
+      <li>Seules les cultures à maturité complète sont comptabilisées (sauf bambou/cactus/canne)</li>
+      <li>Utilisez un village existant pour avoir un grand champ de départ</li>
+      <li>La Verrue du Nether est la meilleure culture — meilleur ratio effort/gain</li>
+      <li>Construisez un farm automatique à pistons pour la canne à sucre</li>
+      <li>Les melons et citrouilles repoussent sur la tige — farm passif rentable</li>
+    </ul>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

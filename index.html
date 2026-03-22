@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MinecraftJobs — Plugin de Métiers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="logo-icon">⚒</span>
+      <span>MinecraftJobs</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="hunter.html">Chasseur</a>
+      <a href="miner.html">Mineur</a>
+      <a href="farmer.html">Fermier</a>
+      <a href="lumberjack.html">Bûcheron</a>
+      <a href="economy.html">Économie</a>
+      <a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a>
+    <a href="hunter.html">Chasseur</a>
+    <a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a>
+    <a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a>
+    <a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">Plugin Spigot 1.18 → 1.21</div>
+      <h1>Minecraft<span class="accent">Jobs</span></h1>
+      <p class="hero-sub">Un système de métiers complet avec économie intégrée,<br>interface graphique et compatibilité Vault / ShopGUIPlus.</p>
+      <div class="hero-btns">
+        <a href="hunter.html" class="btn-primary">Voir les métiers</a>
+        <a href="commands.html" class="btn-ghost">Commandes →</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <a href="hunter.html" class="job-card job-hunter">
+        <span class="job-emoji">⚔</span>
+        <span class="job-name">Chasseur</span>
+        <span class="job-tag">Mobs & Boss</span>
+      </a>
+      <a href="miner.html" class="job-card job-miner">
+        <span class="job-emoji">⛏</span>
+        <span class="job-name">Mineur</span>
+        <span class="job-tag">Minerais & Ores</span>
+      </a>
+      <a href="farmer.html" class="job-card job-farmer">
+        <span class="job-emoji">🌾</span>
+        <span class="job-name">Fermier</span>
+        <span class="job-tag">Cultures & Récoltes</span>
+      </a>
+      <a href="lumberjack.html" class="job-card job-lumberjack">
+        <span class="job-emoji">🪓</span>
+        <span class="job-name">Bûcheron</span>
+        <span class="job-tag">Bois & Arbres</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">💰</div>
+        <h3>Économie Intégrée</h3>
+        <p>Système monétaire complet compatible Vault et ShopGUIPlus. Commandes /money, /pay, /eco incluses.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📊</div>
+        <h3>Niveaux 1 → 100</h3>
+        <p>Progression par XP avec bonus automatiques aux paliers 10, 25, 50, 75 et 100. Jusqu'à +100% XP au niveau max.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🖥</div>
+        <h3>Interface GUI</h3>
+        <p>Menus inventaire interactifs pour choisir son métier, voir sa progression et consulter le classement.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">⚙</div>
+        <h3>100% Configurable</h3>
+        <p>Toutes les valeurs XP, argent, messages et multiplicateurs sont modifiables dans config.yml.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔌</div>
+        <h3>Vault & ShopGUIPlus</h3>
+        <p>S'enregistre automatiquement comme provider Economy Vault. Compatible sans configuration supplémentaire.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💾</div>
+        <h3>Sauvegarde Auto</h3>
+        <p>Données sauvegardées toutes les 5 minutes, à chaque level up et à chaque déconnexion.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="level-section">
+    <h2>Bonus de Niveaux</h2>
+    <p class="section-sub">Des récompenses automatiques à chaque palier clé</p>
+    <div class="level-grid">
+      <div class="level-card">
+        <div class="level-num">10</div>
+        <div class="level-bonus">+10% XP</div>
+      </div>
+      <div class="level-card">
+        <div class="level-num">25</div>
+        <div class="level-bonus">+25% XP</div>
+      </div>
+      <div class="level-card highlight">
+        <div class="level-num">50</div>
+        <div class="level-bonus">+50% XP</div>
+      </div>
+      <div class="level-card">
+        <div class="level-num">75</div>
+        <div class="level-bonus">+75% XP</div>
+      </div>
+      <div class="level-card gold">
+        <div class="level-num">100</div>
+        <div class="level-bonus">+100% XP</div>
+        <div class="level-tag">MAX</div>
+      </div>
+    </div>
+    <div class="formula-box">
+      <span class="formula-label">Formule XP :</span>
+      <code>XP_requise = 100 × niveau_actuel</code>
+    </div>
+  </section>
+
+  <section class="compat-section">
+    <h2>Compatibilité</h2>
+    <div class="compat-grid">
+      <div class="compat-row"><span>Spigot / Paper 1.18 → 1.21.x</span><span class="ok">✓ Supporté</span></div>
+      <div class="compat-row"><span>Vault</span><span class="ok">✓ Provider Economy</span></div>
+      <div class="compat-row"><span>ShopGUIPlus</span><span class="ok">✓ Via Vault</span></div>
+      <div class="compat-row"><span>EssentialsX</span><span class="ok">✓ Cohabitation</span></div>
+      <div class="compat-row"><span>Java 17+</span><span class="ok">✓ Requis</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>MinecraftJobs v1.0.0</span>
+    <span>Spigot 1.18 → 1.21 · Java 17+</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

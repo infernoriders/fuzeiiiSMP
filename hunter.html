@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chasseur — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page-title { color: #e05c3a; }
+  .reward-table tbody tr.boss-row td { color: #e05c3a; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="hunter.html" class="active">Chasseur</a>
+      <a href="miner.html">Mineur</a>
+      <a href="farmer.html">Fermier</a>
+      <a href="lumberjack.html">Bûcheron</a>
+      <a href="economy.html">Économie</a>
+      <a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb">
+    <a href="index.html">Accueil</a><span>/</span><span>Chasseur</span>
+  </div>
+  <div class="page-title-row">
+    <span class="page-emoji">⚔</span>
+    <h1 class="page-title">Chasseur</h1>
+  </div>
+  <p class="page-desc">Tuez des monstres et des animaux pour gagner de l'XP et de l'argent. Chaque créature tête à tête avec votre épée est récompensée.</p>
+</div>
+
+<div class="reward-section">
+  <h3>Monstres hostiles</h3>
+  <table class="reward-table">
+    <thead><tr><th>Créature</th><th>XP</th><th>Argent</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Zombie</td><td><span class="badge-xp">+10 XP</span></td><td><span class="badge-money">+$2.00</span></td><td></td></tr>
+      <tr><td>Squelette</td><td><span class="badge-xp">+12 XP</span></td><td><span class="badge-money">+$2.50</span></td><td></td></tr>
+      <tr><td>Araignée</td><td><span class="badge-xp">+8 XP</span></td><td><span class="badge-money">+$1.50</span></td><td></td></tr>
+      <tr><td>Creeper</td><td><span class="badge-xp">+15 XP</span></td><td><span class="badge-money">+$3.00</span></td><td></td></tr>
+      <tr><td>Enderman</td><td><span class="badge-xp">+25 XP</span></td><td><span class="badge-money">+$5.00</span></td><td></td></tr>
+      <tr><td>Blaze</td><td><span class="badge-xp">+20 XP</span></td><td><span class="badge-money">+$4.00</span></td><td></td></tr>
+      <tr><td>Sorcière</td><td><span class="badge-xp">+18 XP</span></td><td><span class="badge-money">+$3.50</span></td><td></td></tr>
+      <tr><td>Wither Squelette</td><td><span class="badge-xp">+30 XP</span></td><td><span class="badge-money">+$6.00</span></td><td></td></tr>
+      <tr><td>Piglin Brute</td><td><span class="badge-xp">+22 XP</span></td><td><span class="badge-money">+$4.50</span></td><td></td></tr>
+      <tr><td>Noyé</td><td><span class="badge-xp">+12 XP</span></td><td><span class="badge-money">+$2.50</span></td><td></td></tr>
+      <tr><td>Husk</td><td><span class="badge-xp">+12 XP</span></td><td><span class="badge-money">+$2.50</span></td><td></td></tr>
+      <tr><td>Stray</td><td><span class="badge-xp">+14 XP</span></td><td><span class="badge-money">+$3.00</span></td><td></td></tr>
+      <tr><td>Phantom</td><td><span class="badge-xp">+16 XP</span></td><td><span class="badge-money">+$3.50</span></td><td></td></tr>
+      <tr><td>Gardien</td><td><span class="badge-xp">+20 XP</span></td><td><span class="badge-money">+$4.00</span></td><td></td></tr>
+      <tr><td>Grand Gardien</td><td><span class="badge-xp">+50 XP</span></td><td><span class="badge-money">+$15.00</span></td><td><span class="badge-boss">Boss</span></td></tr>
+      <tr class="boss-row"><td>Wither</td><td><span class="badge-xp">+200 XP</span></td><td><span class="badge-money">+$100.00</span></td><td><span class="badge-boss">Boss</span></td></tr>
+      <tr class="boss-row"><td>Dragon de l'End</td><td><span class="badge-xp">+500 XP</span></td><td><span class="badge-money">+$250.00</span></td><td><span class="badge-boss">Boss</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="reward-section">
+  <h3>Animaux</h3>
+  <table class="reward-table">
+    <thead><tr><th>Créature</th><th>XP</th><th>Argent</th></tr></thead>
+    <tbody>
+      <tr><td>Vache</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td></tr>
+      <tr><td>Cochon</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td></tr>
+      <tr><td>Mouton</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td></tr>
+      <tr><td>Poulet</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.80</span></td></tr>
+      <tr><td>Lapin</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.80</span></td></tr>
+      <tr><td>Renard</td><td><span class="badge-xp">+6 XP</span></td><td><span class="badge-money">+$1.20</span></td></tr>
+      <tr><td>Loup</td><td><span class="badge-xp">+8 XP</span></td><td><span class="badge-money">+$1.50</span></td></tr>
+      <tr><td>Ours Polaire</td><td><span class="badge-xp">+12 XP</span></td><td><span class="badge-money">+$2.50</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tips-section">
+  <div class="tips-box">
+    <h3>💡 Conseils Chasseur</h3>
+    <ul>
+      <li>Construire un grinder de monstres pour un farm d'XP ultra-efficace</li>
+      <li>Les Boss (Wither, Dragon) donnent énormément d'XP — farmez-les en boucle</li>
+      <li>Utilisez une épée avec Tranchant V pour éliminer plus vite</li>
+      <li>Le Grand Gardien donne 50 XP — creusez un Monument Marin pour le farm</li>
+      <li>Les Phantoms apparaissent la nuit si vous ne dormez pas — profitez-en</li>
+    </ul>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bûcheron — MinecraftJobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.page-title { color: #d4870f; }</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="logo-icon">⚒</span><span>MinecraftJobs</span></div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+      <a href="farmer.html">Fermier</a>
+      <a href="lumberjack.html" class="active">Bûcheron</a>
+      <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html">Accueil</a><a href="hunter.html">Chasseur</a><a href="miner.html">Mineur</a>
+    <a href="farmer.html">Fermier</a><a href="lumberjack.html">Bûcheron</a>
+    <a href="economy.html">Économie</a><a href="commands.html">Commandes</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Bûcheron</span></div>
+  <div class="page-title-row">
+    <span class="page-emoji">🪓</span>
+    <h1 class="page-title">Bûcheron</h1>
+  </div>
+  <p class="page-desc">Coupez des bûches d'arbres de toutes sortes. Chaque bûche récoltée rapporte XP et argent — du simple chêne aux tiges du Nether.</p>
+</div>
+
+<div class="reward-section">
+  <h3>Bois de l'Overworld</h3>
+  <table class="reward-table">
+    <thead><tr><th>Type de bois</th><th>XP</th><th>Argent</th></tr></thead>
+    <tbody>
+      <tr><td>Chêne</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td></tr>
+      <tr><td>Épicéa</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td></tr>
+      <tr><td>Bouleau</td><td><span class="badge-xp">+3 XP</span></td><td><span class="badge-money">+$0.50</span></td></tr>
+      <tr><td>Jungle</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.70</span></td></tr>
+      <tr><td>Acacia</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.70</span></td></tr>
+      <tr><td>Chêne Noir</td><td><span class="badge-xp">+4 XP</span></td><td><span class="badge-money">+$0.70</span></td></tr>
+      <tr><td>Mangrove</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td></tr>
+      <tr><td>Cerisier</td><td><span class="badge-xp">+5 XP</span></td><td><span class="badge-money">+$1.00</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="reward-section">
+  <h3>Tiges du Nether</h3>
+  <table class="reward-table">
+    <thead><tr><th>Type</th><th>XP</th><th>Argent</th></tr></thead>
+    <tbody>
+      <tr><td>Tige Cramoisi (Crimson)</td><td><span class="badge-xp">+6 XP</span></td><td><span class="badge-money">+$1.20</span></td></tr>
+      <tr><td>Tige Déformée (Warped)</td><td><span class="badge-xp">+6 XP</span></td><td><span class="badge-money">+$1.20</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="reward-section">
+  <h3>Feuilles</h3>
+  <table class="reward-table">
+    <thead><tr><th>Type</th><th>XP</th><th>Argent</th></tr></thead>
+    <tbody>
+      <tr><td>Feuilles de Chêne</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+      <tr><td>Feuilles d'Épicéa</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+      <tr><td>Feuilles de Bouleau</td><td><span class="badge-xp">+1 XP</span></td><td><span class="badge-money">+$0.10</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tips-section">
+  <div class="tips-box">
+    <h3>💡 Conseils Bûcheron</h3>
+    <ul>
+      <li>Mangrove et Cerisier donnent plus d'XP — cherchez ces biomes rares</li>
+      <li>Les tiges Cramoisi/Déformées sont très rentables et poussent vite dans le Nether</li>
+      <li>Plantez vos propres arbres pour un farm illimité sans exploration</li>
+      <li>Avec Efficacité V, vous coupez les arbres entiers en quelques secondes</li>
+      <li>Associez à un farm d'arbres automatique à pistons pour un revenu passif</li>
+    </ul>
+  </div>
+</div>
+
+<footer><div class="footer-inner"><span>MinecraftJobs v1.0.0</span><span>Spigot 1.18 → 1.21 · Java 17+</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
